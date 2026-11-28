@@ -27,7 +27,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var webView: WebView
     private lateinit var progressBar: ProgressBar
 
-    private val dashboardUrl = "https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbyCEOBZPCdtDWMMNGC78xpy5cqpL7dCJASYPRNwnWkifGx37JUzKYyIZr-yvdyOXFlY/exec/exec"
+    private val dashboardUrl = "https://script.google.com/macros/s/AKfycbyCEOBZPCdtDWMMNGC78xpy5cqpL7dCJASYPRNwnWkifGx37JUzKYyIZr-yvdyOXFlY/exec/exec"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
